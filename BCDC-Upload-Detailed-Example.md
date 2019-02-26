@@ -46,10 +46,16 @@ Each **Archive** will provide instructions how to upload experimental data to it
 Along with the experimental data, **the User** will also upload a **file manifest** to **the Archive**.
 
 ### Upload metadata to BCDC
-**The User** will upload metadata to **BCDC** in this order (in order to preserve referential integrity).
-* this
-* that
-* other
+**The User** will upload metadata to **BCDC** in this order (to preserve referential integrity).
+* cell phenotypes
+* specimens
+* processes
+* observations
+* feature sets
+* features
+* genome alignments
+* projects
+* files
 
 ## Metadata Sync from BCDC to the Archive
 **BCDC** will provide an API interface for **the Archive** to retrieve the metadata for a file. A bulk retrieval interface may be also be implemented.
