@@ -1,5 +1,11 @@
 # OSDF Feature Requests
 
+## Documentation
+### Operation Manual
+There should be an operation manual.
+### Troubleshooting Guide
+There should be a troubleshooting guide.
+
 ## Ingest API Clients
 ### CLI Client
 There should be a CLI interface. TBD
