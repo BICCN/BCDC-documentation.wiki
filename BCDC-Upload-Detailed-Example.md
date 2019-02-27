@@ -62,4 +62,4 @@ Along with the experimental data, **the User** will also upload a **file manifes
 **BCDC** will provide an [[API interface|API Draft]] for **the Archive** to retrieve the metadata for a file. A bulk retrieval interface may be also be implemented.
 
 ## Retrieval of data URLs from the Archive
-**The Archive** will provide an API interface to retrieve the URL for each file. Other file-specific metadata present in the **file manifest** may also be included in this retrieval. **BCDC** may call this endpoint in order to provide a download link in a web interface.
+**The Archive** will provide an [[API interface|R24 File Metadata API]] to retrieve the URL for each file. Other file-specific metadata present in the **file manifest** may also be included in this retrieval. **BCDC** may call this endpoint in order to provide a download link in a web interface.
