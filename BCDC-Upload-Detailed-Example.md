@@ -1,4 +1,4 @@
-This is a detailed example of what needs to be done for an initial ingest of transcriptomics data by the U01/U19 user (**the User**), the R24 archive (**the Archive**), and the BCDC metadata repository (**BCDC**).
+This is a detailed example of what needs to be done for an initial ingest of **transcriptomics **data by the U01/U19 user (**the User**), the R24 archive (**the Archive**), and the BCDC metadata repository (**BCDC**).
 
 # Data and Metadata Generation
 ## Experimental Data
