@@ -1,8 +1,8 @@
-This is a detailed example of what needs to be done for an initial ingest of laboratory data by the U01/U19 user (**the User**), the R24 archive (**the Archive**), and the BCDC metadata repository (**BCDC**).
+This is a detailed example of what needs to be done for an initial ingest of transcriptomics data by the U01/U19 user (**the User**), the R24 archive (**the Archive**), and the BCDC metadata repository (**BCDC**).
 
 # Data and Metadata Generation
 ## Experimental Data
-When **the User** performs their experiment, **the User** will generate files that will need to be uploaded to the **Archive**.
+When **the User** collects their data, **the User** will generate files that will need to be uploaded to the **Archive**.
 
 ## Registration with BCDC
 In order to upload data to **BCDC**, **the User** must be set up with accounts and reference objects.
@@ -46,6 +46,7 @@ Each **Archive** will provide instructions how to upload experimental data to it
 Along with the experimental data, **the User** will also upload a **file manifest** to **the Archive**.
 
 ### Upload metadata to BCDC
+**BCDC** will provide an [[API interface|API Draft]] to allow **the User** to upload their metadata to **BCDC**.
 **The User** will upload metadata to **BCDC** in this order (to preserve referential integrity).
 * cell phenotypes
 * specimens
@@ -58,7 +59,7 @@ Along with the experimental data, **the User** will also upload a **file manifes
 * files
 
 ## Metadata Sync from BCDC to the Archive
-**BCDC** will provide an API interface for **the Archive** to retrieve the metadata for a file. A bulk retrieval interface may be also be implemented.
+**BCDC** will provide an [[API interface|API Draft]] for **the Archive** to retrieve the metadata for a file. A bulk retrieval interface may be also be implemented.
 
 ## Retrieval of data URLs from the Archive
-**The Archive** will provide an API to retrieve the URL for each file. Other file-specific metadata present in the **file manifest** may also be included in this retrieval. **BCDC** may call this endpoint in order to provide a download link in a web interface.
+**The Archive** will provide an API interface to retrieve the URL for each file. Other file-specific metadata present in the **file manifest** may also be included in this retrieval. **BCDC** may call this endpoint in order to provide a download link in a web interface.
